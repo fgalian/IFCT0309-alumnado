@@ -1,63 +1,57 @@
 # IFCT0309 · Materiales del alumnado
 
-Materiales de estudio y practicas de aprendizaje del certificado profesional
-**IFCT0309 — Montaje y reparacion de sistemas microinformaticos**.
+Materiales de estudio y prácticas de aprendizaje del certificado profesional **IFCT0309 — Montaje y reparación de sistemas microinformáticos**.
 
-Este repositorio reune, ordenados por modulo y unidad formativa, los documentos
-que se utilizan en clase: presentaciones, manuales de estudio, ejercicios y
-practicas. Su finalidad es que puedas consultarlos y descargarlos en cualquier
-momento y desde cualquier dispositivo.
+Este repositorio reúne, ordenados por módulo, unidad formativa y sesión, los
+documentos que se utilizan en clase: presentaciones, manuales de estudio,
+ejercicios y prácticas. Su finalidad es que puedas consultarlos y descargarlos
+en cualquier momento y desde cualquier dispositivo.
 
-## Como esta organizado
+**Profesor:** Francisco Javier Sánchez Galián
 
-```text
-MF0954_2/
-└── UF0863/
-    ├── README.md        indice de sesiones publicadas
-    └── S01/             materiales de la sesion 1
-```
+## Cómo está organizado
 
-Los nombres `MF0954_2` y `UF0863` son los identificadores oficiales del modulo y
-de la unidad formativa. Cada sesion tiene su propia carpeta con un `README.md`
-que enlaza los documentos y explica que contiene cada uno.
+Los nombres como `MF0954_2` y `UF0863` son los identificadores oficiales del
+módulo y de la unidad formativa. Cada sesión tiene su propia carpeta con un
+`README.md` que enlaza los documentos y explica qué contiene cada uno.
 
-## Unidades formativas disponibles
+## Unidades formativas y sesiones
 
-| Modulo | Unidad formativa | Materiales |
-| --- | --- | --- |
-| MF0954_2 | UF0863 — Reparacion y ampliacion de equipos y componentes hardware microinformaticos | [Ver sesiones](MF0954_2/UF0863/README.md) |
+### 1. MF0954_2 — Reparación de equipamiento microinformático
 
-Los materiales se publican **progresivamente**, a medida que cada sesion se
-revisa y se autoriza su distribucion. Es posible que una sesion que ya se ha
-impartido tarde un poco en aparecer: no se publica nada sin revision previa.
+#### UF0863 — Reparación y ampliación de equipos y componentes hardware microinformáticos
 
-## Como descargar los documentos
+| Sesión | Contenido | Versión | Materiales |
+| --- | --- | --- | --- |
+| 01 | El servicio técnico informático: seguridad y fundamentos eléctricos y electrónicos | 1.0.1 | [Abrir](MF0954_2/UF0863/S01/README.md) |
+
+## Cómo descargar los documentos
 
 No necesitas instalar nada ni crear una cuenta:
 
 1. Entra en la unidad formativa que te interese.
-2. Abre la sesion.
+2. Abre la sesión.
 3. Pulsa en **Descargar** junto al documento que necesites.
-4. Si el navegador abre el PDF en lugar de guardarlo, usa el boton de descarga
+4. Si el navegador abre el PDF en lugar de guardarlo, usa el botón de descarga
    del visor.
 
-Tambien puedes descargar el repositorio completo desde el boton **Code** de
-GitHub, pero para el dia a dia basta con abrir los PDF que necesites.
+También puedes descargar el repositorio completo desde el botón **Code** de
+GitHub, pero para el día a día basta con abrir los PDF que necesites.
 
 ## Atribuciones y derechos de uso
 
-Las fotografias de terceros que aparecen en los materiales proceden de Wikimedia
-Commons y tienen licencia verificada. Su autoria, licencia y procedencia se
+Las fotografías de terceros que aparecen en los materiales proceden de Wikimedia
+Commons y tienen licencia verificada. Su autoría, licencia y procedencia se
 detallan en [`ATRIBUCIONES.md`](ATRIBUCIONES.md).
 
-Los contenidos originales del curso y los esquemas tecnicos son de elaboracion
+Los contenidos originales del curso y los esquemas técnicos son de elaboración
 propia. La posibilidad de consultar y descargar estos documentos no supone una
-autorizacion general para modificarlos o redistribuirlos. Consulta
+autorización general para modificarlos o redistribuirlos. Consulta
 [`DERECHOS_DE_USO.md`](DERECHOS_DE_USO.md).
 
 ## Aviso
 
 Este repositorio es material formativo elaborado para un curso concreto. **No es
-una publicacion oficial** del Servicio Publico de Empleo Estatal, del Servicio
-Regional de Empleo y Formacion, del Ministerio de Educacion ni de ninguna otra
-administracion publica.
+una publicación oficial** del Servicio Público de Empleo Estatal, del Servicio
+Regional de Empleo y Formación, del Ministerio de Educación ni de ninguna otra
+administración pública.

@@ -1,13 +1,12 @@
 # UF0863 · Materiales del alumnado
 
-Esta unidad formativa forma parte del modulo MF0954_2 del certificado
-IFCT0309. Las sesiones se publican a medida que se aprueban y autorizan.
+**UF0863 — Reparación y ampliación de equipos y componentes hardware microinformáticos**
 
-| Sesion | Fecha | Contenido | Version | Materiales |
-| --- | --- | --- | --- | --- |
-| 1 | 2026-12-15 | El servicio tecnico informatico: seguridad y fundamentos electricos y electronicos | 1.0.0 | [Ver materiales](S01/README.md) |
+Esta unidad formativa forma parte del módulo MF0954_2. Las sesiones se
+publican a medida que se aprueban y autorizan.
 
-## Aviso
+| Sesión | Contenido | Versión | Materiales |
+| --- | --- | --- | --- |
+| 01 | El servicio técnico informático: seguridad y fundamentos eléctricos y electrónicos | 1.0.1 | [Abrir](S01/README.md) |
 
-Material formativo del curso. No es una publicacion oficial de ninguna
-administracion publica.
+[Volver al índice general](../../README.md)
