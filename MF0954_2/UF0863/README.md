@@ -8,5 +8,6 @@ publican a medida que se aprueban y autorizan.
 | Sesión | Contenido | Versión | Materiales |
 | --- | --- | --- | --- |
 | 01 | El servicio técnico informático: seguridad y fundamentos eléctricos y electrónicos | 1.0.1 | [Abrir](S01/README.md) |
+| 02 | Electrónica digital e instrumentación | 1.0.0 | [Abrir](S02/README.md) |
 
 [Volver al índice general](../../README.md)

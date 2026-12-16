@@ -24,6 +24,7 @@ módulo y de la unidad formativa. Cada sesión tiene su propia carpeta con un
 | Sesión | Contenido | Versión | Materiales |
 | --- | --- | --- | --- |
 | 01 | El servicio técnico informático: seguridad y fundamentos eléctricos y electrónicos | 1.0.1 | [Abrir](MF0954_2/UF0863/S01/README.md) |
+| 02 | Electrónica digital e instrumentación | 1.0.0 | [Abrir](MF0954_2/UF0863/S02/README.md) |
 
 ## Cómo descargar los documentos
 
