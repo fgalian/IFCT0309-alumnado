@@ -1,0 +1,13 @@
+# Vector de comprobación del archivo inicial P02
+# El archivo inicial no está cableado: la salida se ignora con <DC> y el vector
+# solo acredita que el proyecto abre, que las entradas responden y que la salida
+# existe. Resultado esperado: 8 vectores, 8 correctos, 0 fallidos.
+A B C S
+0 0 0 <DC>
+0 0 1 <DC>
+0 1 0 <DC>
+0 1 1 <DC>
+1 0 0 <DC>
+1 0 1 <DC>
+1 1 0 <DC>
+1 1 1 <DC>

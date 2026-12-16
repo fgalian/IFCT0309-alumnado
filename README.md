@@ -35,6 +35,9 @@ No necesitas instalar nada ni crear una cuenta:
 3. Pulsa en **Descargar** junto al documento que necesites.
 4. Si el navegador abre el PDF en lugar de guardarlo, usa el botón de descarga
    del visor.
+5. Algunas sesiones incluyen además una carpeta `recursos` con circuitos de
+   simulación, vectores de prueba y su guía de uso. Se abren con programas
+   libres que se indican en la propia guía.
 
 También puedes descargar el repositorio completo desde el botón **Code** de
 GitHub, pero para el día a día basta con abrir los PDF que necesites.
